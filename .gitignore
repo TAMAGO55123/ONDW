@@ -1,0 +1,5 @@
+.DS_Store
+a.txt
+test.py
+.venv/
+req_py.sh
